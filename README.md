@@ -43,7 +43,7 @@ BUSINESS_DASHBOARD/
 ## ⚙️ Setup Instructions
 
 ### Prerequisites
-- Python 3.10+
+- Python 3.14.3
 - Node.js 18+
 - MySQL 8.0
 
