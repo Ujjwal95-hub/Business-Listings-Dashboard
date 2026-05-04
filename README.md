@@ -1,7 +1,6 @@
 # 🏢 Business Listings Dashboard
 
-A full-stack web application that collects, stores, and visualizes business listings data. Built as part of the Honeybee Digital Python Development Internship Assignment.
-
+A full-stack web application that collects, stores, and visualizes business listings data.
 ---
 
 ## 🛠️ Tech Stack
