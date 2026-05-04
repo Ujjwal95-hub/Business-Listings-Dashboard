@@ -21,5 +21,5 @@ VALUES
 ('XYZ Cafe', 'Cafe', 'Los Angeles', '456 Elm St', '555-5678', 'JustDial'),
 ('PQR Bookstore', 'Bookstore', 'Chicago', '789 Oak St', '555-9012', 'JustDial');
 
-DROP Table listing_master;
-SELECT id, business_name, category, created_at FROM listing_master;
+SELECT * FROM listing_master;
+SELECT COUNT(*) FROM listing_master;
